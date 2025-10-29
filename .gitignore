@@ -1,0 +1,6 @@
+.venv/
+.vscode/
+artifacts/*
+data/*
+app/__pycache__/
+*.pyc
